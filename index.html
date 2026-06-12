@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Road Crash Hospitalised Injuries</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+
+  <header>
+<h1>Hospitalised Injuries from Road Crashes in Australia</h1>
+
+<p>
+  Road crash hospitalisations represent an ongoing public health and road safety issue in Australia. Between 2011 and 2021, approximately 34,000 to 40,000 people were hospitalised each year.
+</p>
+
+<p>
+  This visualisation investigates two questions: how hospitalisations
+  changed over time, and which major road user groups recorded the
+  highest numbers in 2021.
+</p>
+
+<p class="intro-purpose">
+  Use the controls and interactive charts below to explore the long-term
+  trend, annual percentage changes, and differences between road user groups.
+</p>
+
+<p id="status">Loading data...</p>
+
+  </header>
+
+
+  <!-- LINE CHART SECTION -->
+  <section>
+
+    <h2 id="lineChartTitle">
+      National Hospitalisation Trend from 2011 to 2021
+    </h2>
+   <p class="chart-question" id="lineQuestion">
+  <strong>Question:</strong>
+  How did annual road crash hospitalisations change between 2011 and 2021?
+</p>
+
+    <div class="chart-controls">
+
+      <label for="lineMetricSelect">
+        Line chart metric:
+      </label>
+
+      <select id="lineMetricSelect">
+        <option value="total">
+          Annual hospitalisations
+        </option>
+
+        <option value="change">
+          Year-on-year change (%)
+        </option>
+      </select>
+
+    </div>
+
+    <div class="story-box">
+      <h3>Trend insight</h3>
+
+      <div id="lineStory" class="story-content">
+        Loading trend insight...
+      </div>
+    </div>
+
+    <svg
+      id="lineChart"
+      width="900"
+      height="430"
+    ></svg>
+
+    <p class="chart-note" id="lineAxisNote">
+      Note: The vertical axis begins at 30,000 to make annual
+      changes easier to see.
+    </p>
+
+  </section>
+
+
+  <!-- BAR CHART SECTION -->
+  <section>
+
+    <h2 id="barChartTitle">
+      Hospitalisations by Road User Group in 2021
+    </h2>
+
+ <p class="chart-question" id="barQuestion">
+  <strong>Question:</strong>
+  Which of the five selected road user groups recorded the most
+  hospitalisations in 2021?
+</p>
+
+    <div class="chart-controls">
+
+      <div>
+        <label for="metricSelect">
+          Metric:
+        </label>
+
+        <select id="metricSelect">
+          <option value="total">
+            Total hospitalisations
+          </option>
+
+          <option value="daily">
+            Average per day
+          </option>
+        </select>
+      </div>
+
+      <div>
+        <label for="categorySelect">
+          Road user category:
+        </label>
+
+        <select id="categorySelect">
+          <option value="All">
+            All road users
+          </option>
+        </select>
+      </div>
+
+    </div>
+
+    <div class="story-box">
+      <h3>Key insight</h3>
+
+      <div id="barStory" class="story-content">
+  Select a metric or road-user group to explore the data.
+</div>
+    </div>
+
+    <svg
+      id="barChart"
+      width="900"
+      height="470"
+    ></svg>
+
+  </section>
+
+
+  <div id="tooltip"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+```

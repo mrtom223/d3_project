@@ -1,0 +1,188 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #4a6aaa;
+  margin: 0;
+  padding: 30px;
+  color: #000000;
+}
+
+h1 {
+  margin-bottom: 10px;
+  color: white;
+}
+
+  p {
+    max-width: none;
+    line-height: 1.5;
+    color: white;
+}
+
+#status {
+  font-weight: bold;
+  color: #eeeeef;
+}
+
+section {
+  background: rgb(255, 255, 255);
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.axis text {
+  font-size: 12px;
+}
+
+.axis path,
+.axis line {
+  stroke: #000000;
+}
+
+.line {
+  fill: none;
+  stroke: steelblue;
+  stroke-width: 3;
+}
+
+.dot {
+  fill: steelblue;
+}
+
+
+
+.bar:hover,
+.dot:hover {
+  fill: greenyellow;
+}
+
+.axis-label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#tooltip {
+  position: absolute;
+  opacity: 0;
+  background: greenyellow;
+  border: 1px solid #333;
+  padding: 8px;
+  border-radius: 5px;
+  pointer-events: none;
+  font-size: 13px;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.metric-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.metric-number {
+  font-size: 30px;
+  font-weight: bold;
+  color: #315f9e;
+  margin-bottom: 6px;
+}
+
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 800px) {
+  .metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.chart-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  align-items: center;
+  margin: 20px 0;
+  padding: 15px;
+  background: #eef3fa;
+  border-radius: 8px;
+}
+
+.chart-controls label {
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.chart-controls select {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #9ca3af;
+}
+
+.story-box {
+  margin: 20px 0;
+  padding: 15px 20px;
+  background: #f8fafc;
+  border-left: 5px solid #315f9e;
+  border-radius: 5px;
+}
+
+.story-box h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.story-box p {
+  margin: 0;
+  color:#000000;
+}
+
+.bar.active {
+  opacity: 1;
+}
+
+.bar.muted {
+  opacity: 0.25;
+}
+
+.bar-label {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.chart-question {
+  margin: 10px 0 18px;
+  color: #374151;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.story-content {
+  color: #111111;
+  line-height: 1.6;
+}
+
+.story-content p {
+  margin: 8px 0;
+  color: #111111;
+}
+
+.story-content p:first-child {
+  margin-top: 0;
+}
+
+.story-content p:last-child {
+  margin-bottom: 0;
+}
+
+.story-content strong {
+  color: #1f4f91;
+}
+
